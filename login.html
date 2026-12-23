@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loom Garments | Employee sign in</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header id="photo">
+    <img src="shirts.png" alt="Linen shirts on wooden hangers">
+    <div class="logo">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 13 20 3l17 10-17 10zM3 21l17 10 17-10M3 29l17 10 17-10"/></svg>
+      Loom
+    </div>
+    <div class="caption">
+      <small>Dhaka, Bangladesh</small>
+      <p>Made with care.<br><em>Stitch by stitch.</em></p>
+    </div>
+  </header>
+  <main id="login">
+    <a class="back" href="index.html">← Back to home</a>
+    <section>
+      <small>Employee portal</small>
+      <form>
+        <h1>Welcome back</h1>
+        <p>Sign in to your Loom Garments account.</p>
+        <label for="staff">Employee ID</label>
+        <div class="field">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></svg>
+          <input type="text" id="staff" placeholder="Enter your employee ID" autocomplete="username" required>
+        </div>
+        <label for="password">Password</label>
+        <div class="field">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"/></svg>
+          <input type="password" id="password" placeholder="Enter your password" autocomplete="off" required>
+          <button id="eye" type="button" aria-label="Show password">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12Q12 -5 23 12Q12 29 1 12Z"/><circle cx="12" cy="12" r="3"/><path id="slash" d="M3 3l18 18"/></svg>
+          </button>
+        </div>
+        <div id="error" role="alert"></div>
+        <button class="primary">Sign in <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+        <button type="button" id="help">Forgot password?</button>
+        <p id="hint" hidden>Contact your HR manager with your employee ID to request a password reset. Never share your password.</p>
+      </form>
+    </section>
+    <footer>© 2026 Loom Garments</footer>
+  </main>
+  <main id="portal" hidden>
+    <div class="bar"><a href="index.html" class="logo">Loom</a><span id="identity"></span><button id="logout">Sign out ↗</button></div>
+    <small>Dhaka · Employee portal</small>
+    <h1 id="title" tabindex="-1"></h1>
+    <div id="cards"></div>
+    <nav aria-label="Dashboard sections"></nav>
+    <div id="panel"></div>
+    <div role="status" id="notice"></div>
+    <footer>Sample data · Changes stay in this browser</footer>
+  </main>
+</body>
+</html>
